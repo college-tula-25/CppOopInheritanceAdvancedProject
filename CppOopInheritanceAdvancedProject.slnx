@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CppOopInheritanceAdvancedProject/CppOopInheritanceAdvancedProject.vcxproj" Id="b38c3a4b-f921-4dd7-9000-e3ec6388ca27" />
+</Solution>
